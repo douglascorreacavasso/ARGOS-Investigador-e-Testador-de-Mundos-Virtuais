@@ -1,0 +1,6 @@
+# Dependências para executar todas as bancadas de referência.
+playwright
+opencv-python
+numpy
+trimesh
+scipy

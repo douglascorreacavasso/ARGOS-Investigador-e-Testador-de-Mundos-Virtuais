@@ -1,0 +1,3 @@
+# Publicação inicial do núcleo — 17/12/2026
+
+Módulos de exploração, oráculos, reprodução, regressão, persistência, multiagentes, metamorfismo, investigação espacial e geometria da v0.4 foram incorporados. O núcleo publicado pode ser exercitado com `python -m examples.publication_demo` e `python -m unittest discover -s tests -v`, após instalar `numpy trimesh scipy`. O protótipo local completo já possuía 14 bancadas, 49 testes e capturas; não confundir esse pacote com a publicação parcial inicial. GUI, workbench, fontes restantes, mídias binárias, integração com programas reais e instalador ainda precisam ser transferidos/homologados. A página index é vitrine estática; GitHub Pages não está confirmado como habilitado.
