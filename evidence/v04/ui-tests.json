@@ -1,0 +1,97 @@
+{
+  "tabs": [
+    {
+      "tab": "Central",
+      "action": null,
+      "screenshot": "01-central.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Mundos",
+      "action": null,
+      "screenshot": "02-mundos.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Geometria",
+      "action": "geomBad",
+      "screenshot": "03-geometria.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Física",
+      "action": "physBad",
+      "screenshot": "04-fisica.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Espacial",
+      "action": "spBad",
+      "screenshot": "14-espacial.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Visão",
+      "action": "visRun",
+      "screenshot": "05-visao.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Interfaces",
+      "action": "webBad",
+      "screenshot": "06-interfaces.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Regras",
+      "action": "mut",
+      "screenshot": "07-regras.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Agentes",
+      "action": "swrun",
+      "screenshot": "08-agentes.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Replay",
+      "action": "rerun",
+      "screenshot": "09-replay.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Memória",
+      "action": "reg",
+      "screenshot": "10-memoria.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Evidências",
+      "action": null,
+      "screenshot": "11-evidencias.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Integrações",
+      "action": null,
+      "screenshot": "12-integracoes.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Aula",
+      "action": null,
+      "screenshot": "13-aula.png",
+      "status": "passed"
+    }
+  ],
+  "extra_checks": [
+    "trajectory JSON import",
+    "open mesh JSON import",
+    "healthy mesh reference",
+    "layer navigation",
+    "healthy baseline",
+    "JSON export payload (browser save intercepted)"
+  ],
+  "javascript_errors": []
+}

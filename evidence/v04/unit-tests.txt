@@ -1,0 +1,54 @@
+test_mirror (test_extensions.Extensions.test_mirror) ... ok
+test_swarm (test_extensions.Extensions.test_swarm) ... ok
+test_swarm_determinism (test_extensions.Extensions.test_swarm_determinism) ... ok
+test_bounds (test_legacy.Tests.test_bounds) ... ok
+test_clean (test_legacy.Tests.test_clean) ... ok
+test_collision (test_legacy.Tests.test_collision) ... ok
+test_coverage (test_legacy.Tests.test_coverage) ... ok
+test_exception (test_legacy.Tests.test_exception) ... ok
+test_invalid_scene (test_legacy.Tests.test_invalid_scene) ... ok
+test_many_seeds (test_legacy.Tests.test_many_seeds) ... ok
+test_replay (test_legacy.Tests.test_replay) ... ok
+test_score (test_legacy.Tests.test_score) ... ok
+test_unreachable (test_legacy.Tests.test_unreachable) ... ok
+test_zero_steps (test_legacy.Tests.test_zero_steps) ... ok
+test_bridge (test_v02.Tests.test_bridge) ... ok
+test_bridge_reject (test_v02.Tests.test_bridge_reject) ... ok
+test_budget (test_v02.Tests.test_budget) ... ok
+test_clean (test_v02.Tests.test_clean) ... ok
+test_defects (test_v02.Tests.test_defects) ... ok
+test_determinism (test_v02.Tests.test_determinism) ... ok
+test_geometry (test_v02.Tests.test_geometry) ... ok
+test_invalid (test_v02.Tests.test_invalid) ... ok
+test_random_seeds (test_v02.Tests.test_random_seeds) ... ok
+test_regression (test_v02.Tests.test_regression) ... ok
+test_static (test_v02.Tests.test_static) ... ok
+test_store (test_v02.Tests.test_store) ... ok
+test_zero (test_v02.Tests.test_zero) ... ok
+test_closed (test_v04.MeshTests.test_closed) ... ok
+test_degenerate (test_v04.MeshTests.test_degenerate) ... ok
+test_duplicate (test_v04.MeshTests.test_duplicate) ... ok
+test_invalid_index (test_v04.MeshTests.test_invalid_index) ... ok
+test_open (test_v04.MeshTests.test_open) ... ok
+test_open_allowed (test_v04.MeshTests.test_open_allowed) ... ok
+test_route (test_v04.MeshTests.test_route) ... ok
+test_500_seeded_segments (test_v04.SpatialTests.test_500_seeded_segments) ... ok
+test_clear (test_v04.SpatialTests.test_clear) ... ok
+test_corner_not_false_positive (test_v04.SpatialTests.test_corner_not_false_positive) ... ok
+test_hash (test_v04.SpatialTests.test_hash) ... ok
+test_hidden (test_v04.SpatialTests.test_hidden) ... ok
+test_invalid (test_v04.SpatialTests.test_invalid) ... ok
+test_route (test_v04.SpatialTests.test_route) ... ok
+test_stationary_inside (test_v04.SpatialTests.test_stationary_inside) ... ok
+test_tangent (test_v04.SpatialTests.test_tangent) ... ok
+test_time (test_v04.SpatialTests.test_time) ... ok
+test_browser (test_workbench.WorkbenchTests.test_browser) ... ok
+test_budget (test_workbench.WorkbenchTests.test_budget) ... ok
+test_campaign (test_workbench.WorkbenchTests.test_campaign) ... ok
+test_mesh (test_workbench.WorkbenchTests.test_mesh) ... ok
+test_physics (test_workbench.WorkbenchTests.test_physics) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 5.841s
+
+OK

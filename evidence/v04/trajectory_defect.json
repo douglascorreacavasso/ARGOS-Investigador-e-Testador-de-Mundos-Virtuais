@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "scope": "sphere vs static AABB; linear interpolation; no dynamics or arbitrary mesh collision",
+  "status": "failed",
+  "segments": 2,
+  "obstacles": 1,
+  "checks": 2,
+  "contact_pairs": 0,
+  "finding_count": 1,
+  "findings": [
+    {
+      "code": "inter_sample_penetration",
+      "obstacle": "parede",
+      "segment": 0,
+      "time_at_min_distance": 0.05,
+      "position_at_min_distance": [
+        2.0,
+        0.0,
+        1.0
+      ],
+      "center_distance_m": 0.0,
+      "radial_overlap_m": 0.35,
+      "endpoints_clear": true
+    }
+  ],
+  "scene": {
+    "schema_version": 1,
+    "radius": 0.35,
+    "tolerance": 1e-06,
+    "obstacles": [
+      {
+        "id": "parede",
+        "min": [
+          2,
+          -1,
+          0
+        ],
+        "max": [
+          2.2,
+          1,
+          2
+        ]
+      }
+    ],
+    "samples": [
+      {
+        "t": 0,
+        "position": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "t": 0.1,
+        "position": [
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "t": 0.2,
+        "position": [
+          5,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "sha256": "65bfaa5a9ba81a46c862b444da3d6e16f49a89b642cf9fe2da1f0e2adf8383b9"
+}

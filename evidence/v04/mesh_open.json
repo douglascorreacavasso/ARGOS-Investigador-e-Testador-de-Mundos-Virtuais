@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "vertices": 8,
+  "faces": 11,
+  "boundary_edges": 3,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "duplicate_faces": 0,
+  "unused_vertices": 0,
+  "watertight": false,
+  "winding_consistent": true,
+  "require_closed": true,
+  "status": "failed",
+  "findings": [
+    {
+      "code": "open_boundary",
+      "count": 3
+    }
+  ],
+  "input_sha256": "7b29df584f2de760be17a9d706a465dc854011c67ad0ba52b9e1fd6221adf32e",
+  "scope": "indexed topology only; self-intersection and inter-mesh collision not tested",
+  "sha256": "263f9f96df0d25939ed6a516ae682fad7c0e23a2116e8f484196c9e615c0678a"
+}
