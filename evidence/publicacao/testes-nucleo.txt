@@ -1,0 +1,17 @@
+Reexecução local, 17/12/2026. Núcleo publicado no commit d75976b7c9854fee0f7f4ec351b60757174ff894.
+10 arquivos Python + arquivo de testes: 11/11 SHA de blob Git iguais ao ambiente local.
+Comando: python -m unittest discover -s tests -p test_publication.py -v
+
+test_clean ... ok
+test_collision ... ok
+test_insufficient_coverage ... ok
+test_mesh ... ok
+test_regression ... ok
+test_store ... ok
+test_sweep ... ok
+
+Ran 7 tests in 0.865s
+OK
+
+Baseline local integral v0.4: Ran 49 tests in 7.610s, OK.
+Não é execução CI remota nem homologação Windows ou de jogos reais.
