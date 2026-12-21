@@ -1,0 +1,171 @@
+{
+  "scene": {
+    "schema_version": 1,
+    "world": {
+      "layers": [
+        [
+          "S.#",
+          "..#",
+          "..#"
+        ],
+        [
+          "..#",
+          "..#",
+          "..G"
+        ]
+      ]
+    }
+  },
+  "report": {
+    "schema_version": 1,
+    "input_sha256": "5986cb8b8e77eaf8a4483113795e0901b4d10b823572179b359586e53a2cc3ec",
+    "status": "passed",
+    "scope": "Discrete 2D/3D grid; six-connected unit cost; alternatives bounded, not exhaustive; no mesh navmesh or physical radius.",
+    "reachable_cells": 13,
+    "open_cells": 13,
+    "unreachable_regions": [],
+    "routes": [
+      {
+        "goal": [
+          2,
+          2,
+          1
+        ],
+        "path": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ]
+        ],
+        "length": 5,
+        "alternatives": [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ]
+          ]
+        ],
+        "alternative_attempts": 5
+      }
+    ],
+    "findings": [],
+    "sha256": "bcca740c2ff96ffff594cc81712fd53ee8d9717f6a8b21d884d6ae9431508c30"
+  }
+}

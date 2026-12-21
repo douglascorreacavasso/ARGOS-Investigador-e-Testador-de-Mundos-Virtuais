@@ -1,0 +1,11 @@
+{
+  "seed": 73,
+  "cases": 100,
+  "expected_distribution": {
+    "b_inside_a": 5,
+    "surface_or_self_contact": 34,
+    "disjoint": 61
+  },
+  "mismatches": [],
+  "scope": "Analytic axis-aligned cubes; no real imported assets."
+}

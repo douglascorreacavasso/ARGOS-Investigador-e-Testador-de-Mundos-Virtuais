@@ -1,0 +1,271 @@
+{
+  "scene": {
+    "schema_version": 1,
+    "mesh_a": {
+      "vertices": [
+        [
+          -2.0,
+          -2.0,
+          -2.0
+        ],
+        [
+          2.0,
+          -2.0,
+          -2.0
+        ],
+        [
+          2.0,
+          2.0,
+          -2.0
+        ],
+        [
+          -2.0,
+          2.0,
+          -2.0
+        ],
+        [
+          -2.0,
+          -2.0,
+          2.0
+        ],
+        [
+          2.0,
+          -2.0,
+          2.0
+        ],
+        [
+          2.0,
+          2.0,
+          2.0
+        ],
+        [
+          -2.0,
+          2.0,
+          2.0
+        ]
+      ],
+      "faces": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          6,
+          5
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          2,
+          7,
+          6
+        ],
+        [
+          3,
+          0,
+          4
+        ],
+        [
+          3,
+          4,
+          7
+        ]
+      ]
+    },
+    "mesh_b": {
+      "vertices": [
+        [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        [
+          0.5,
+          -0.5,
+          -0.5
+        ],
+        [
+          0.5,
+          0.5,
+          -0.5
+        ],
+        [
+          -0.5,
+          0.5,
+          -0.5
+        ],
+        [
+          -0.5,
+          -0.5,
+          0.5
+        ],
+        [
+          0.5,
+          -0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.5
+        ],
+        [
+          -0.5,
+          0.5,
+          0.5
+        ]
+      ],
+      "faces": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          6,
+          5
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          2,
+          7,
+          6
+        ],
+        [
+          3,
+          0,
+          4
+        ],
+        [
+          3,
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "report": {
+    "schema_version": 1,
+    "input_sha256": "1fbb28c546240aac2b15935bfb2cf00580d30532f117c5d95b67a1204b670031",
+    "self_a": {
+      "findings": [],
+      "tested_pairs": 54,
+      "adjacent_pairs": 46,
+      "degenerate_faces": [],
+      "complete": true,
+      "budget_exhausted": false
+    },
+    "findings": [
+      {
+        "code": "solid_containment",
+        "relation": "b_inside_a"
+      }
+    ],
+    "scope": "Static indexed triangle surfaces; adjacent overlap; containment only for single connected, closed, oriented, non-self-intersecting shells; tolerance-based floating point.",
+    "self_b": {
+      "findings": [],
+      "tested_pairs": 54,
+      "adjacent_pairs": 46,
+      "degenerate_faces": [],
+      "complete": true,
+      "budget_exhausted": false
+    },
+    "topology_a": [],
+    "topology_b": [],
+    "surface_test": {
+      "schema_version": 1,
+      "mode": "two_mesh_surfaces",
+      "status": "passed",
+      "complete": true,
+      "faces_a": 12,
+      "faces_b": 12,
+      "tested_pairs": 0,
+      "skipped_shared_vertex_pairs": 0,
+      "degenerate_faces_a": [],
+      "degenerate_faces_b": [],
+      "findings": [],
+      "budget_exhausted": false,
+      "input_sha256": "54d166698ac43fd2cc258ddcbb3b85f79ede3465ec427d5b0864e0fcdd88440b",
+      "scope": "Static triangle surfaces, contact counts as hit; self-test excludes shared-index faces; no solid containment, dynamic collision or exact arithmetic.",
+      "sha256": "f5c28f58c0a0c4707b5a1797612fac23a7b437d3b6c728f5a1b79d33b1022c6c"
+    },
+    "absolute_winding": {
+      "a_in_b": 0.0,
+      "b_in_a": 1.0000000000000002
+    },
+    "relation": "b_inside_a",
+    "complete": true,
+    "status": "failed",
+    "sha256": "645cd559b12bbd7f108c8ea818e5470f6b7a11bcd6e9bce066c1f2884b7fe6ba"
+  }
+}
