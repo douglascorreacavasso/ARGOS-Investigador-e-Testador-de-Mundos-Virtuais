@@ -1,0 +1,129 @@
+{
+  "browser": "Chromium /tmp/chromium",
+  "transport": "direct loopback HTTP",
+  "tabs": [
+    {
+      "tab": "Central",
+      "action": null,
+      "screenshot": "01-central.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Mundos",
+      "action": null,
+      "screenshot": "02-mundos.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Geometria",
+      "action": "geomBad",
+      "screenshot": "03-geometria.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Física",
+      "action": "physBad",
+      "screenshot": "04-física.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Espacial",
+      "action": "spBad",
+      "screenshot": "05-espacial.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Triângulos",
+      "action": "advBad",
+      "screenshot": "06-triângulos.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Sólidos",
+      "action": "advBad",
+      "screenshot": "07-sólidos.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Navegação",
+      "action": "advBad",
+      "screenshot": "08-navegação.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Dinâmica",
+      "action": "advBad",
+      "screenshot": "09-dinâmica.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Aprendizado",
+      "action": "advRun",
+      "screenshot": "10-aprendizado.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Visão",
+      "action": "visRun",
+      "screenshot": "11-visão.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Interfaces",
+      "action": "webBad",
+      "screenshot": "12-interfaces.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Regras",
+      "action": "mut",
+      "screenshot": "13-regras.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Agentes",
+      "action": "swrun",
+      "screenshot": "14-agentes.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Replay",
+      "action": "rerun",
+      "screenshot": "15-replay.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Memória",
+      "action": "reg",
+      "screenshot": "16-memória.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Evidências",
+      "action": null,
+      "screenshot": "17-evidências.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Integrações",
+      "action": null,
+      "screenshot": "18-integrações.png",
+      "status": "passed"
+    },
+    {
+      "tab": "Aula",
+      "action": null,
+      "screenshot": "19-aula.png",
+      "status": "passed"
+    }
+  ],
+  "extra_checks": [
+    "Triângulos: referência + exportação + reimportação JSON",
+    "Sólidos: referência + exportação + reimportação JSON",
+    "Navegação: referência + exportação + reimportação JSON",
+    "Dinâmica: referência + exportação + reimportação JSON",
+    "Dinâmica: cinemática saudável",
+    "Aprendizado: nova campanha com memória persistida"
+  ],
+  "javascript_errors": []
+}

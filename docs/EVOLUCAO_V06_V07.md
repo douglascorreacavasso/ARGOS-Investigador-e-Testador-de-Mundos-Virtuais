@@ -27,3 +27,9 @@ A interface privada recuperada contém 19 bancadas: 14 originais, Triângulos re
 
 ## Gates remanescentes
 Continuam pendentes: navmesh contínua/rotacional/articulada, solver físico independente, validação em malhas de produção e alvos reais; integração CERBERUS e outros programas (rodada 3); instalador EXE único, atualização/rollback, testes Windows/macOS e stress (rodadas 4/5); PTSA integral. Os laudos são evidências de execução, não certificação.
+
+## Fechamento de evidências
+- 68 testes portáveis do núcleo aprovados (20 do repositório candidato anterior + 48 novos); 120 testes cumulativos do pacote privado (incluindo as 49 verificações da V0.4, 20 anteriores do repositório e 3 novos testes de controladores, memória e HTTP). Baterias locais Linux, não CI Windows.
+- 19 bancadas exercitadas no Chromium 158 via HTTP loopback real, zero erros JavaScript, seis verificações adicionais (importação/exportação nas quatro bancadas geométricas/dinâmicas, cinemática saudável e memória persistida). Capturas reais no ZIP privado. Logs `evidence/v07/full-tests.txt` e `evidence/v07/ui-tests.json`.
+- Benchmark adicional em **dois mapas sintéticos diferentes do mapa de treino**, 10 sementes por mapa e 80 ações incluindo replay: detecção parede 19/20 uniforme, 20/20 adaptativo sem memória, 20/20 adaptativo com memória. Ações médias até primeira falha (condicional à detecção): 30,95 / 2,95 / 1. Ver `evidence/v07/adaptive-heldout.json`. Isso comprova transferência limitada de categorias para esses dois mapas artificiais, não generalização para produção.
+- Dependências efetivamente usadas no Linux: NumPy 2.3.5, SciPy 1.17.0, Trimesh 5.2.5, OpenCV headless 5.1.0.95, Playwright 1.62.0; Chromium 158.0.8127.0. O executável Chromium pré-instalado não existia; o download oficial foi negado. Utilizada distribuição npm `@sparticuz/chromium` apenas no ambiente de teste, sem incorporá-la ao pacote de distribuição.
