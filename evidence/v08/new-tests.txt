@@ -1,0 +1,17 @@
+test_bad_input (test_v08_interop_release.InteropTests.test_bad_input) ... ok
+test_cain (test_v08_interop_release.InteropTests.test_cain) ... ok
+test_cinetica (test_v08_interop_release.InteropTests.test_cinetica) ... ok
+test_origami (test_v08_interop_release.InteropTests.test_origami) ... ok
+test_player (test_v08_interop_release.InteropTests.test_player) ... ok
+test_stl (test_v08_interop_release.InteropTests.test_stl) ... ok
+test_studio (test_v08_interop_release.InteropTests.test_studio) ... ok
+test_xodo_omission (test_v08_interop_release.InteropTests.test_xodo_omission) ... ok
+test_empty_rollback (test_v08_interop_release.ReleaseTests.test_empty_rollback) ... ok
+test_path_traversal (test_v08_interop_release.ReleaseTests.test_path_traversal) ... ok
+test_unlisted_file (test_v08_interop_release.ReleaseTests.test_unlisted_file) ... ok
+test_update_rollback_integrity (test_v08_interop_release.ReleaseTests.test_update_rollback_integrity) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.542s
+
+OK

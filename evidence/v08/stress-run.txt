@@ -1,0 +1,1 @@
+{'requests': 240, 'workers': 8, 'passed': 240, 'failed': 0, 'elapsed_s': 2.375, 'p50_s': 0.047, 'p95_s': 0.2586, 'max_s': 0.4274, 'max_rss_kib_linux': 42180, 'sqlite_unique_runs': 30, 'memory_valid': True}

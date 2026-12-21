@@ -1,0 +1,352 @@
+{
+  "cases": [
+    {
+      "target": "PLAYER",
+      "input": "player.json",
+      "input_sha256": "844f829609fac6fe5a5a56fdcb0d579b4c0269bcc6e6085d40f2b17fd75d65b8",
+      "status": "passed",
+      "findings": 0,
+      "omitted": 0,
+      "checks": null,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "player-report.json"
+    },
+    {
+      "target": "Studio Games",
+      "input": "studio.json",
+      "input_sha256": "5f90f907f9e37a1558f5868382933e914627797ce11e68473f52a0f38f06cd4c",
+      "status": "passed",
+      "findings": 0,
+      "omitted": 0,
+      "checks": null,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "studio-report.json"
+    },
+    {
+      "target": "XODÓ",
+      "input": "xodo.json",
+      "input_sha256": "d03c5f759e9ef2b0e922b7f957575e9ae45522361b77516e90ad7d9453016b8a",
+      "status": "inconclusive",
+      "findings": 0,
+      "omitted": 81,
+      "checks": null,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "xodo-report.json"
+    },
+    {
+      "target": "ORIGAMI",
+      "input": "v01-gato.json",
+      "input_sha256": "d58d912393e3ea079c27074a3f1a78536ec973688e34f316750a22d1331828e6",
+      "status": "failed",
+      "findings": 3,
+      "omitted": 0,
+      "checks": null,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "v01-gato-report.json"
+    },
+    {
+      "target": "ORIGAMI",
+      "input": "v01-raposa.json",
+      "input_sha256": "228f44ece212bb90e421c7c2ad127b5a963e5259328b5272d51df4c408671dba",
+      "status": "failed",
+      "findings": 22,
+      "omitted": 0,
+      "checks": null,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "v01-raposa-report.json"
+    },
+    {
+      "target": "ORIGAMI",
+      "input": "v01-lobo.json",
+      "input_sha256": "8601c081d143801c27e1d2ca7e69d6f0982c56d72717209095f5da4185f92752",
+      "status": "failed",
+      "findings": 25,
+      "omitted": 0,
+      "checks": null,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "v01-lobo-report.json"
+    },
+    {
+      "target": "Mesa3D",
+      "input": "mesa.stl",
+      "input_sha256": "1ae34ee35ccd13cc30d8b306ca24637dc4e7086e42c4874bdf27198616da350b",
+      "status": "failed",
+      "findings": 33,
+      "omitted": 0,
+      "checks": null,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "mesa-report.json"
+    },
+    {
+      "target": "ROBOFICINA",
+      "input": "robo.stl",
+      "input_sha256": "6bca621bd118a50080f32e991278581fe4041a8772e1ec6adb3b08611f59b0f6",
+      "status": "failed",
+      "findings": 8,
+      "omitted": 0,
+      "checks": null,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "robo-report.json"
+    },
+    {
+      "target": "CAIN",
+      "input": "cain-observations.json",
+      "input_sha256": "9b86ca8baba1b6b38d33ee88759ae1b3efc030c3bf5446770c62c8c09b7c59fc",
+      "status": "passed",
+      "findings": 0,
+      "omitted": 0,
+      "checks": 1200,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "cain-observations-report.json"
+    },
+    {
+      "target": "CINÉTICA",
+      "input": "../kinematics_reference.json",
+      "input_sha256": "b503fe27544c1eb2eab9e4a344dd4344fbcffbc94f14991860ccfbc84d7eae16",
+      "status": "passed",
+      "findings": 0,
+      "omitted": 0,
+      "checks": null,
+      "contract": [
+        {
+          "id": "contrato-json-schema",
+          "head": "INTEGRIDADE",
+          "status": "PASS",
+          "detail": {
+            "erros": [],
+            "truncado": false
+          },
+          "required": true
+        },
+        {
+          "id": "integracao-em-execucao",
+          "head": "INTEGRIDADE",
+          "status": "NOT_RUN",
+          "detail": "Consumidor e fornecedor não executados",
+          "required": true
+        }
+      ],
+      "engine": {
+        "engine": "jsonschema"
+      },
+      "report": "kinematics_reference-report.json"
+    }
+  ],
+  "invalid_contract": [
+    {
+      "id": "contrato-json-schema",
+      "head": "INTEGRIDADE",
+      "status": "FAIL",
+      "detail": {
+        "erros": [
+          {
+            "path": [
+              "status"
+            ],
+            "validator": "enum"
+          }
+        ],
+        "truncado": false
+      },
+      "required": true
+    },
+    {
+      "id": "integracao-em-execucao",
+      "head": "INTEGRIDADE",
+      "status": "NOT_RUN",
+      "detail": "Consumidor e fornecedor não executados",
+      "required": true
+    }
+  ],
+  "cerberus": "0.3.0; recovered private package",
+  "scope": "Only CINÉTICA input is synthetic. CAIN sampled native runtime. Other input artifacts extracted from real source commits."
+}

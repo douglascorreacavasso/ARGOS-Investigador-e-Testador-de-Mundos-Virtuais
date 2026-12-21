@@ -1,0 +1,2 @@
+[('PLAYER', 'passed', 0, 0), ('Studio Games', 'passed', 0, 0), ('XODÓ', 'inconclusive', 0, 81), ('ORIGAMI', 'failed', 3, 0), ('ORIGAMI', 'failed', 22, 0), ('ORIGAMI', 'failed', 25, 0), ('Mesa3D', 'failed', 33, 0), ('ROBOFICINA', 'failed', 8, 0), ('CAIN', 'passed', 0, 0), ('CINÉTICA', 'passed', 0, 0)]
+CERBERUS: 10 valid and one invalid rejected

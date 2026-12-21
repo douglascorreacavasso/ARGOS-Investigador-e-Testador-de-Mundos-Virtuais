@@ -1,3 +1,7 @@
+## Candidata 0.8.0-alpha.1 — rodadas 3/4 (21/12/2026)
+
+[Resultados, limitações, instalação e continuidade](docs/EVOLUCAO_V08.md). Núcleo, adaptadores e gerenciamento de versões nesta branch; interface integral e artefatos dos outros projetos permanecem no pacote privado. Não representa V1.0 nem homologação Windows.
+
 # ARGOS — Investigador e Testador de Mundos Virtuais
 
 Idealização e direção: Douglas Corrêa Cavasso. Prioridade altíssima.
