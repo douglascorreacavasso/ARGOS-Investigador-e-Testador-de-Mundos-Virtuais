@@ -32,3 +32,7 @@ Os exemplos usam mundos sintéticos. Consulte [estado da publicação](docs/PUBL
 
 ## Acervo central
 [Ficha técnica 60 — ARGOS](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/60%20-%20ARGOS.md).
+
+## Candidato 0.7.0-alpha.1 — rodadas 1 e 2
+
+Implementações incrementais de contenção/autointerseção, rotas XYZ discretas, colisão dinâmica por translação, auditoria cinemática e seleção adaptativa com memória. Veja [escopo, contratos, resultados e limitações](docs/EVOLUCAO_V06_V07.md). A branch principal permanece preservada; não há versão 1.0 ou instalador homologado.

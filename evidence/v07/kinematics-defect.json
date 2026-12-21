@@ -1,0 +1,94 @@
+{
+  "scene": {
+    "schema_version": 1,
+    "acceleration": [
+      0,
+      -9.81,
+      0
+    ],
+    "samples": [
+      {
+        "t": 0,
+        "position": [
+          0,
+          5.0,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "t": 0.1,
+        "position": [
+          0,
+          4.965,
+          0
+        ],
+        "velocity": [
+          0,
+          -0.7000000000000001,
+          0
+        ]
+      },
+      {
+        "t": 0.4,
+        "position": [
+          0,
+          4.4399999999999995,
+          0
+        ],
+        "velocity": [
+          0,
+          -2.8000000000000003,
+          0
+        ]
+      },
+      {
+        "t": 1,
+        "position": [
+          0,
+          1.5,
+          0
+        ],
+        "velocity": [
+          0,
+          -7,
+          0
+        ]
+      }
+    ]
+  },
+  "report": {
+    "schema_version": 1,
+    "input_sha256": "2cbad62098c054b11dcd1a3dadc9b4f09784b6afa79ac379ccd8cc6564460ab7",
+    "status": "failed",
+    "findings": [
+      {
+        "code": "kinematic_residual",
+        "segment": 0,
+        "position_error": 0.014050000000000118,
+        "velocity_error": 0.281
+      },
+      {
+        "code": "kinematic_residual",
+        "segment": 1,
+        "position_error": 0.12645000000000017,
+        "velocity_error": 0.8430000000000004
+      },
+      {
+        "code": "kinematic_residual",
+        "segment": 2,
+        "position_error": 0.5058000000000007,
+        "velocity_error": 1.686
+      }
+    ],
+    "segments": 3,
+    "max_position_error": 0.5058000000000007,
+    "max_velocity_error": 1.686,
+    "scope": "Measured samples vs declared constant acceleration; no contact, collision response or physics simulation.",
+    "sha256": "00adc6e0ea9d44fd3588b0d7765aeae90844ee21889b4398f924b05c0ec5f0d8"
+  }
+}

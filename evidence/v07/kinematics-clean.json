@@ -1,0 +1,75 @@
+{
+  "scene": {
+    "schema_version": 1,
+    "acceleration": [
+      0,
+      -9.81,
+      0
+    ],
+    "samples": [
+      {
+        "t": 0,
+        "position": [
+          0,
+          5.0,
+          0
+        ],
+        "velocity": [
+          0,
+          -0.0,
+          0
+        ]
+      },
+      {
+        "t": 0.1,
+        "position": [
+          0,
+          4.95095,
+          0
+        ],
+        "velocity": [
+          0,
+          -0.9810000000000001,
+          0
+        ]
+      },
+      {
+        "t": 0.4,
+        "position": [
+          0,
+          4.215199999999999,
+          0
+        ],
+        "velocity": [
+          0,
+          -3.9240000000000004,
+          0
+        ]
+      },
+      {
+        "t": 1,
+        "position": [
+          0,
+          0.09499999999999975,
+          0
+        ],
+        "velocity": [
+          0,
+          -9.81,
+          0
+        ]
+      }
+    ]
+  },
+  "report": {
+    "schema_version": 1,
+    "input_sha256": "74f2c0334a966cf9bad7c47ee15a044a7a0f5c60a9b6fcf43762450cc0146ef0",
+    "status": "passed",
+    "findings": [],
+    "segments": 3,
+    "max_position_error": 4.440892098500626e-16,
+    "max_velocity_error": 0.0,
+    "scope": "Measured samples vs declared constant acceleration; no contact, collision response or physics simulation.",
+    "sha256": "dcf25a8df3a7a91ea9b2f6aeaa2a3c9c48adb98ade0754249e01920009a0e659"
+  }
+}

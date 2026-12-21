@@ -1,0 +1,511 @@
+{
+  "scope": "Synthetic same small grid; training seed 123 vs evaluation seeds 0\u201319, same known geometry and injected wall defect; not held-out worlds or generalization. 80 total actions including replay. Mean first fault conditional on detection.",
+  "summary": {
+    "uniform": {
+      "runs": 20,
+      "wall_detected": 15,
+      "any_fault_detected": 15,
+      "mean_first_fault_step_detected": 40.4,
+      "mean_coverage": 0.3348039215686274,
+      "mean_steps": 80
+    },
+    "adaptive": {
+      "runs": 20,
+      "wall_detected": 20,
+      "any_fault_detected": 20,
+      "mean_first_fault_step_detected": 3.45,
+      "mean_coverage": 0.3833333333333333,
+      "mean_steps": 79.9
+    },
+    "adaptive_memory": {
+      "runs": 20,
+      "wall_detected": 20,
+      "any_fault_detected": 20,
+      "mean_first_fault_step_detected": 1,
+      "mean_coverage": 0.39215686274509803,
+      "mean_steps": 80
+    }
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "method": "uniform",
+      "first_fault_step": 46,
+      "wall_detected": true,
+      "coverage": 0.3333333333333333,
+      "steps": 80
+    },
+    {
+      "seed": 0,
+      "method": "adaptive",
+      "first_fault_step": 5,
+      "wall_detected": true,
+      "coverage": 0.38235294117647056,
+      "steps": 80
+    },
+    {
+      "seed": 0,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 1,
+      "method": "uniform",
+      "first_fault_step": null,
+      "wall_detected": false,
+      "coverage": 0.3431372549019608,
+      "steps": 80
+    },
+    {
+      "seed": 1,
+      "method": "adaptive",
+      "first_fault_step": 5,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 1,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 2,
+      "method": "uniform",
+      "first_fault_step": 18,
+      "wall_detected": true,
+      "coverage": 0.3333333333333333,
+      "steps": 80
+    },
+    {
+      "seed": 2,
+      "method": "adaptive",
+      "first_fault_step": 5,
+      "wall_detected": true,
+      "coverage": 0.38235294117647056,
+      "steps": 80
+    },
+    {
+      "seed": 2,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 3,
+      "method": "uniform",
+      "first_fault_step": null,
+      "wall_detected": false,
+      "coverage": 0.3137254901960784,
+      "steps": 80
+    },
+    {
+      "seed": 3,
+      "method": "adaptive",
+      "first_fault_step": 2,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 3,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 4,
+      "method": "uniform",
+      "first_fault_step": 63,
+      "wall_detected": true,
+      "coverage": 0.3333333333333333,
+      "steps": 80
+    },
+    {
+      "seed": 4,
+      "method": "adaptive",
+      "first_fault_step": 3,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 4,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 5,
+      "method": "uniform",
+      "first_fault_step": 28,
+      "wall_detected": true,
+      "coverage": 0.37254901960784315,
+      "steps": 80
+    },
+    {
+      "seed": 5,
+      "method": "adaptive",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.38235294117647056,
+      "steps": 80
+    },
+    {
+      "seed": 5,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 6,
+      "method": "uniform",
+      "first_fault_step": 53,
+      "wall_detected": true,
+      "coverage": 0.35294117647058826,
+      "steps": 80
+    },
+    {
+      "seed": 6,
+      "method": "adaptive",
+      "first_fault_step": 4,
+      "wall_detected": true,
+      "coverage": 0.37254901960784315,
+      "steps": 80
+    },
+    {
+      "seed": 6,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 7,
+      "method": "uniform",
+      "first_fault_step": 13,
+      "wall_detected": true,
+      "coverage": 0.3137254901960784,
+      "steps": 80
+    },
+    {
+      "seed": 7,
+      "method": "adaptive",
+      "first_fault_step": 5,
+      "wall_detected": true,
+      "coverage": 0.37254901960784315,
+      "steps": 80
+    },
+    {
+      "seed": 7,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 8,
+      "method": "uniform",
+      "first_fault_step": 44,
+      "wall_detected": true,
+      "coverage": 0.3431372549019608,
+      "steps": 80
+    },
+    {
+      "seed": 8,
+      "method": "adaptive",
+      "first_fault_step": 2,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 8,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 9,
+      "method": "uniform",
+      "first_fault_step": 32,
+      "wall_detected": true,
+      "coverage": 0.3137254901960784,
+      "steps": 80
+    },
+    {
+      "seed": 9,
+      "method": "adaptive",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.37254901960784315,
+      "steps": 79
+    },
+    {
+      "seed": 9,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 10,
+      "method": "uniform",
+      "first_fault_step": 70,
+      "wall_detected": true,
+      "coverage": 0.3333333333333333,
+      "steps": 80
+    },
+    {
+      "seed": 10,
+      "method": "adaptive",
+      "first_fault_step": 5,
+      "wall_detected": true,
+      "coverage": 0.37254901960784315,
+      "steps": 80
+    },
+    {
+      "seed": 10,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 11,
+      "method": "uniform",
+      "first_fault_step": 14,
+      "wall_detected": true,
+      "coverage": 0.3235294117647059,
+      "steps": 80
+    },
+    {
+      "seed": 11,
+      "method": "adaptive",
+      "first_fault_step": 5,
+      "wall_detected": true,
+      "coverage": 0.38235294117647056,
+      "steps": 80
+    },
+    {
+      "seed": 11,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 12,
+      "method": "uniform",
+      "first_fault_step": null,
+      "wall_detected": false,
+      "coverage": 0.3235294117647059,
+      "steps": 80
+    },
+    {
+      "seed": 12,
+      "method": "adaptive",
+      "first_fault_step": 4,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 12,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 13,
+      "method": "uniform",
+      "first_fault_step": 39,
+      "wall_detected": true,
+      "coverage": 0.3235294117647059,
+      "steps": 80
+    },
+    {
+      "seed": 13,
+      "method": "adaptive",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 13,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 14,
+      "method": "uniform",
+      "first_fault_step": 16,
+      "wall_detected": true,
+      "coverage": 0.3627450980392157,
+      "steps": 80
+    },
+    {
+      "seed": 14,
+      "method": "adaptive",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.38235294117647056,
+      "steps": 80
+    },
+    {
+      "seed": 14,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 15,
+      "method": "uniform",
+      "first_fault_step": 32,
+      "wall_detected": true,
+      "coverage": 0.3333333333333333,
+      "steps": 80
+    },
+    {
+      "seed": 15,
+      "method": "adaptive",
+      "first_fault_step": 3,
+      "wall_detected": true,
+      "coverage": 0.38235294117647056,
+      "steps": 79
+    },
+    {
+      "seed": 15,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 16,
+      "method": "uniform",
+      "first_fault_step": null,
+      "wall_detected": false,
+      "coverage": 0.3431372549019608,
+      "steps": 80
+    },
+    {
+      "seed": 16,
+      "method": "adaptive",
+      "first_fault_step": 3,
+      "wall_detected": true,
+      "coverage": 0.37254901960784315,
+      "steps": 80
+    },
+    {
+      "seed": 16,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 17,
+      "method": "uniform",
+      "first_fault_step": 62,
+      "wall_detected": true,
+      "coverage": 0.3431372549019608,
+      "steps": 80
+    },
+    {
+      "seed": 17,
+      "method": "adaptive",
+      "first_fault_step": 5,
+      "wall_detected": true,
+      "coverage": 0.38235294117647056,
+      "steps": 80
+    },
+    {
+      "seed": 17,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 18,
+      "method": "uniform",
+      "first_fault_step": null,
+      "wall_detected": false,
+      "coverage": 0.3431372549019608,
+      "steps": 80
+    },
+    {
+      "seed": 18,
+      "method": "adaptive",
+      "first_fault_step": 5,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 18,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    },
+    {
+      "seed": 19,
+      "method": "uniform",
+      "first_fault_step": 76,
+      "wall_detected": true,
+      "coverage": 0.3137254901960784,
+      "steps": 80
+    },
+    {
+      "seed": 19,
+      "method": "adaptive",
+      "first_fault_step": 4,
+      "wall_detected": true,
+      "coverage": 0.38235294117647056,
+      "steps": 80
+    },
+    {
+      "seed": 19,
+      "method": "adaptive_memory",
+      "first_fault_step": 1,
+      "wall_detected": true,
+      "coverage": 0.39215686274509803,
+      "steps": 80
+    }
+  ]
+}
