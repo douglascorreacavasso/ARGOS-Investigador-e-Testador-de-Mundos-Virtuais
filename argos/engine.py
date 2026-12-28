@@ -82,3 +82,8 @@ def regression(before,after):
     def keys(r):return {(f['code'],tuple(f.get('position',[])) if f.get('method')=='static_bfs' else ()) for f in r['findings']}
     a,b=keys(before),keys(after)
     return {'comparable':comparable,'new':sorted(b-a),'persistent':sorted(a&b),'not_observed_again':sorted(a-b),'coverage_delta':after['coverage_transitions']-before['coverage_transitions'],'gate':'inconclusive' if not comparable or after['coverage_transitions']<before['coverage_transitions'] else ('failed' if b else ('passed' if after['status']=='passed' else 'inconclusive'))}
+
+def investigate_civil_fixture(world,defect='none',seed=42,budget=80,baseline_budget=30,db=None):
+    """Normal QA then optional CAIN in a bounded synthetic 2D fixture, never a physical adapter."""
+    from .cain_coverage import run
+    return run(world,defect,seed,budget,baseline_budget,db)

@@ -32,3 +32,6 @@ Os exemplos usam mundos sintéticos. Consulte [estado da publicação](docs/PUBL
 
 ## Acervo central
 [Ficha técnica 60 — ARGOS](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/blob/main/60%20-%20ARGOS.md).
+
+## Nucleo 0.4.1 candidato CAIN R24
+[Escopo, provas e limites](docs/CAIN-R24-COBERTURA.md).
